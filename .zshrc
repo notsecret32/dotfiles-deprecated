@@ -48,3 +48,10 @@ alias vi="nvim"
 if command -v tmux &> /dev/null && [ -z "$TMUX" ]; then
   tmux attach-session -dt default || tmux new-session -s default
 fi
+
+# bun completions
+[ -s "/home/user/.bun/_bun" ] && source "/home/user/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
